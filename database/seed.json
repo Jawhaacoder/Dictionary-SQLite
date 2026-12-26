@@ -1,0 +1,98 @@
+[
+  {
+    "word": "one",
+    "meaning": "нэг",
+    "russian": "один",
+    "description": "1 гэсэн тоо."
+  },
+  {
+    "word": "two",
+    "meaning": "хоёр",
+    "russian": "два",
+    "description": "2 гэсэн тоо."
+  },
+  {
+    "word": "three",
+    "meaning": "гурав",
+    "russian": "три",
+    "description": "3 гэсэн тоо."
+  },
+  {
+    "word": "four",
+    "meaning": "дөрөв",
+    "russian": "четыре",
+    "description": "4 гэсэн тоо."
+  },
+  {
+    "word": "five",
+    "meaning": "тав",
+    "russian": "пять",
+    "description": "5 гэсэн тоо."
+  },
+  {
+    "word": "six",
+    "meaning": "зургаа",
+    "russian": "шесть",
+    "description": "6 гэсэн тоо."
+  },
+  {
+    "word": "seven",
+    "meaning": "долоо",
+    "russian": "семь",
+    "description": "7 гэсэн тоо."
+  },
+  {
+    "word": "eight",
+    "meaning": "найм",
+    "russian": "восемь",
+    "description": "8 гэсэн тоо."
+  },
+  {
+    "word": "nine",
+    "meaning": "ес",
+    "russian": "девять",
+    "description": "9 гэсэн тоо."
+  },
+  {
+    "word": "ten",
+    "meaning": "арав",
+    "russian": "десять",
+    "description": "10 гэсэн тоо."
+  },
+  {
+    "word": "book",
+    "meaning": "ном",
+    "russian": "книга",
+    "description": "Унших зориулалттай хэвлэмэл эсвэл цахим бүтээл."
+  },
+  {
+    "word": "student",
+    "meaning": "оюутан",
+    "russian": "студент",
+    "description": "Их, дээд сургуульд суралцагч."
+  },
+  {
+    "word": "teacher",
+    "meaning": "багш",
+    "russian": "учитель",
+    "description": "Хичээл зааж, мэдлэг олгодог хүн."
+  },
+  {
+    "word": "water",
+    "meaning": "ус",
+    "russian": "вода",
+    "description": "Амьдралд шаардлагатай шингэн бодис."
+  },
+  {
+    "word": "sun",
+    "meaning": "нар",
+    "russian": "солнце",
+    "description": "Дэлхийд гэрэл, дулаан өгдөг од."
+  },
+  {
+    "word": "moon",
+    "meaning": "сар",
+    "russian": "луна",
+    "description": "Дэлхийн байгалийн дагуул."
+  }
+]

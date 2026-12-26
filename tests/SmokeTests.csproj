@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>Exe</OutputType><TargetFramework>net48</TargetFramework>
+  <PlatformTarget>x64</PlatformTarget><LangVersion>7.3</LangVersion>
+  <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+ </PropertyGroup>
+ <ItemGroup>
+  <Compile Include="..\Dictionary\WordRepository.cs" Link="WordRepository.cs" />
+  <PackageReference Include="System.Data.SQLite" Version="2.0.5" />
+  <PackageReference Include="SourceGear.sqlite3" Version="3.50.3" GeneratePathProperty="true" ExcludeAssets="build;buildTransitive" />
+  <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+ </ItemGroup>
+ <Target Name="CopyNativeSqlite" AfterTargets="Build">
+  <Copy SourceFiles="$(PkgSourceGear_sqlite3)\runtimes\win-x64\native\e_sqlite3.dll" DestinationFolder="$(TargetDir)" />
+ </Target>
+</Project>

@@ -1,0 +1,12 @@
+.vs/
+**/bin/
+**/obj/
+packages/
+*.user
+*.suo
+*.db-journal
+*.db-wal
+*.db-shm
+build.log
+setup-build.log
+# Seed dict.db, publish/ and installer-output/ are intentionally allowed for this assignment.

@@ -1,0 +1,15 @@
+Third-party components
+
+System.Data.SQLite 2.0.5
+ADO.NET Data Provider for SQLite
+Copyright: Public Domain (NuGet metadata)
+https://www.nuget.org/packages/System.Data.SQLite/2.0.5
+
+SourceGear.sqlite3 3.50.3
+Native SQLite build, e_sqlite3.dll (Windows x64)
+Copyright 2014-2025 SourceGear, LLC (package metadata)
+https://www.nuget.org/packages/SourceGear.sqlite3/3.50.3
+SQLite core: https://sqlite.org/copyright.html
+
+.NET Framework 4.8 is required but not redistributed in this ZIP.
+Inno Setup is used to compile the installer and is not included.
